@@ -4,8 +4,13 @@ import { FiBookOpen, FiAward } from "react-icons/fi";
 const education = [
   {
     degree: "Master of Science in Computer Science",
-    school: "University of North Texas",
+    school: "Sacred Heart University | Fairfield, CT",
     icon: FiAward,
+  },
+  {
+    degree: "Bachelor of Technology in Electronics and Communication Engineering",
+    school: "Jawaharlal Nehru Technological University | Hyderabad, India",
+    icon: FiBookOpen,
   },
 ];
 

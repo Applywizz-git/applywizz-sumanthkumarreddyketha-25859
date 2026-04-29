@@ -4,50 +4,28 @@
 
 @layer base {
   :root {
-    --background: 45 100% 98%;
-    --foreground: 30 20% 10%;
-    --card: 45 100% 95%;
-    --card-foreground: 30 20% 10%;
-    --popover: 45 100% 95%;
-    --popover-foreground: 30 20% 10%;
-    --primary: 45 100% 40%;
+    --background: 45 60% 98%;
+    --foreground: 30 40% 15%;
+    --card: 45 60% 96%;
+    --card-foreground: 30 40% 15%;
+    --popover: 45 60% 96%;
+    --popover-foreground: 30 40% 15%;
+    --primary: 45 100% 45%;
     --primary-foreground: 45 100% 98%;
-    --secondary: 30 20% 20%;
+    --secondary: 30 40% 25%;
     --secondary-foreground: 45 100% 98%;
-    --accent: 45 90% 50%;
-    --accent-foreground: 30 20% 5%;
+    --accent: 45 100% 50%;
+    --accent-foreground: 30 40% 10%;
     --highlight: 48 100% 70%;
-    --highlight-foreground: 30 20% 5%;
-    --muted: 45 30% 90%;
-    --muted-foreground: 30 20% 40%;
+    --highlight-foreground: 30 40% 10%;
+    --muted: 45 40% 92%;
+    --muted-foreground: 30 20% 45%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 45 50% 85%;
-    --input: 45 50% 85%;
-    --ring: 45 90% 50%;
+    --border: 45 40% 88%;
+    --input: 45 40% 88%;
+    --ring: 45 100% 50%;
     --radius: 1rem;
-  }
-
-  .dark {
-    --background: 30 20% 5%;
-    --foreground: 45 100% 95%;
-    --card: 30 20% 8%;
-    --card-foreground: 45 100% 95%;
-    --popover: 30 20% 8%;
-    --popover-foreground: 45 100% 95%;
-    --primary: 45 90% 50%;
-    --primary-foreground: 30 20% 5%;
-    --secondary: 45 20% 15%;
-    --secondary-foreground: 45 100% 95%;
-    --accent: 45 90% 50%;
-    --accent-foreground: 30 20% 5%;
-    --highlight: 48 100% 65%;
-    --highlight-foreground: 30 20% 5%;
-    --muted: 30 20% 15%;
-    --muted-foreground: 45 50% 70%;
-    --border: 30 20% 20%;
-    --input: 30 20% 20%;
-    --ring: 45 90% 50%;
   }
 }
 
@@ -56,11 +34,12 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-body antialiased;
+    @apply text-foreground font-body antialiased;
+    background-color: hsl(45, 60%, 98%);
     background-image: 
-      radial-gradient(at 0% 0%, hsla(45, 100%, 50%, 0.05) 0px, transparent 50%),
-      radial-gradient(at 100% 0%, hsla(48, 100%, 70%, 0.05) 0px, transparent 50%),
-      radial-gradient(at 50% 50%, hsla(45, 100%, 50%, 0.02) 0px, transparent 50%);
+      radial-gradient(at 0% 0%, hsla(45, 100%, 50%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(48, 100%, 70%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 50% 50%, hsla(45, 100%, 50%, 0.05) 0px, transparent 50%);
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-heading;

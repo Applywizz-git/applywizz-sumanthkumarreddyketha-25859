@@ -6,53 +6,53 @@ import {
 const skillCategories = [
   {
     icon: FiCode,
-    title: "Programming Languages",
-    skills: ["Java", "JavaScript", "TypeScript", "SQL"],
+    title: "Frontend Engineering",
+    skills: ["React.js", "Angular (2-19)", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3", "Tailwind CSS", "Responsive Design", "Web Performance Optimization"],
   },
   {
     icon: FiServer,
-    title: "Backend Development",
-    skills: ["Spring Boot", "Spring MVC", "Spring Security", "Spring Data JPA", "Hibernate", "Spring Cloud", "Spring WebFlux", "Microservices", "REST APIs", "GraphQL", "OpenAPI (Swagger)", "Feign Client", "Resilience4j"],
-  },
-  {
-    icon: FiPieChart,
-    title: "Frontend Development",
-    skills: ["React.js", "Angular", "HTML5", "CSS3"],
+    title: "Backend Engineering & APIs",
+    skills: ["Java", "Spring Boot", "Hibernate", "Node.js", "Express.js", "RESTful APIs", "GraphQL", "API Design", "API Gateway", "Middleware Development", "Maven", "Oracle"],
   },
   {
     icon: FiDatabase,
-    title: "Data & Persistence",
-    skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
+    title: "Databases & Data Systems",
+    skills: ["MongoDB", "PostgreSQL", "MySQL", "Firebase Firestore", "Data Modeling", "Query Optimization"],
+  },
+  {
+    icon: FiPieChart,
+    title: "Full Stack & Architecture",
+    skills: ["MERN Stack", "MEAN Stack", "Microservices Architecture", "Monorepo (Nx)", "System Design", "Distributed Systems", "Scalable Web Applications", "Event-Driven Architecture", "Kafka"],
   },
   {
     icon: FiCloud,
-    title: "Cloud & Distributed Systems",
-    skills: ["AWS (Lambda, API Gateway, ECS, EKS, S3, CloudFront, IAM)", "GCP (Cloud Run, Pub/Sub)", "Serverless Architecture"],
-  },
-  {
-    icon: FiZap,
-    title: "DevOps & CI/CD",
-    skills: ["Docker", "Kubernetes", "Jenkins", "GitHub Actions", "Azure DevOps", "Terraform", "Maven", "Gradle"],
-  },
-  {
-    icon: FiActivity,
-    title: "Event Streaming & Integration",
-    skills: ["Apache Kafka", "Event-Driven Architecture"],
-  },
-  {
-    icon: FiShield,
-    title: "Security & Authentication",
-    skills: ["Spring Security", "JWT", "OAuth2", "RBAC"],
-  },
-  {
-    icon: FiBarChart2,
-    title: "Observability & Monitoring",
-    skills: ["Prometheus", "Grafana", "Splunk", "Datadog"],
+    title: "Cloud & Platform Engineering",
+    skills: ["AWS", "Microsoft Azure", "Google Cloud Platform (GCP)", "Cloud-Native Applications", "Docker", "Kubernetes", "CI/CD Pipelines", "Jenkins", "GitHub Actions", "Azure DevOps"],
   },
   {
     icon: FiCheckCircle,
-    title: "Software Engineering Practices",
-    skills: ["System Design", "Design Patterns", "SOLID Principles", "Agile", "Test-Driven Development"],
+    title: "Testing & Quality Engineering",
+    skills: ["Jest", "Cypress", "Playwright", "Unit Testing", "Integration Testing", "End-to-End Testing", "TDD", "Accessibility Testing", "SonarQube"],
+  },
+  {
+    icon: FiShield,
+    title: "Security & Identity",
+    skills: ["OAuth2", "JWT", "Role-Based Access Control (RBAC)", "Azure AD", "API Security"],
+  },
+  {
+    icon: FiActivity,
+    title: "Performance Scalability & Observability",
+    skills: ["Performance Optimization", "Caching Strategies", "Application Scalability", "Logging & Monitoring (Splunk)", "System Reliability"],
+  },
+  {
+    icon: FiZap,
+    title: "AI Integration",
+    skills: ["API-Based AI Integration", "OpenAI API (conceptual)", "Intelligent Automation Workflows"],
+  },
+  {
+    icon: FiBarChart2,
+    title: "Tools & Engineering  Practices",
+    skills: ["Git", "Agile (Scrum)", "JIRA", "Code Reviews", "Continuous Integration", "Continuous Delivery"],
   },
 ];
 

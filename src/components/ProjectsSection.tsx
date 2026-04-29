@@ -1,30 +1,39 @@
 import { motion } from "framer-motion";
-import { FiLayers, FiCloud, FiUsers, FiCpu, FiExternalLink, FiZap, FiShield } from "react-icons/fi";
+import { FiLayers, FiCloud, FiUsers, FiCpu, FiExternalLink, FiZap, FiShield, FiBriefcase } from "react-icons/fi";
 
 const projects = [
   {
-    icon: FiCpu,
-    title: "Enterprise Billing Microservices Platform",
-    description: "Built microservices using Java, Spring Boot, and Spring Cloud with Apache Kafka for billing and invoicing workflows.",
-    tags: ["Java", "Spring Boot", "Kafka", "Docker", "Kubernetes"],
-    highlights: ["Improved scalability", "Reduced processing latency by 55%", "Secured with JWT"],
-    image: "/projects/billing.png",
+    icon: FiBriefcase,
+    title: "Wealth Solutions Platform TSI, MAAE, Fee and Financial Planning Advice (FPA)",
+    description: "Developed advisor-facing modules using Angular, TypeScript, Java (Spring Boot), and REST APIs to support portfolio access and financial planning workflows used by 500+ advisors in daily client servicing.",
+    tags: ["Angular", "TypeScript", "Java", "Spring Boot", "REST APIs", "Nx Monorepo", "WCAG 2.0"],
+    highlights: [
+      "Engineered efficient data handling using virtual scrolling, lazy loading, and optimized backend APIs to process 50K+ financial records, improving responsiveness across high-usage advisor dashboards.",
+      "Established Nx monorepo architecture, reusable Angular components, and WCAG 2.0-compliant UI standards, enabling consistent feature delivery and improving accessibility across enterprise wealth applications."
+    ],
+    image: "/projects/wealth.png",
   },
   {
     icon: FiZap,
-    title: "Real-Time Order Processing System",
-    description: "Implemented event-driven backend services using Java and Spring Boot with Apache Kafka for order processing.",
-    tags: ["Java", "Spring Boot", "Kafka", "React.js", "GCP"],
-    highlights: ["50% reduction in processing delays", "Real-time tracking UI", "Scalable on Cloud Run"],
-    image: "/projects/order.png",
+    title: "ConFIRM Contract Financial Inputs Reconciliation Manager",
+    description: "Built Angular-based reconciliation interfaces integrated with Java Spring Boot microservices and REST APIs to support financial validation workflows across multiple GE Vernova business units.",
+    tags: ["Angular", "Java", "Spring Boot", "REST APIs", "Kafka", "Oracle Database"],
+    highlights: [
+      "Implemented Kafka-based event streaming between backend services and frontend dashboards, enabling near real-time reconciliation updates and improving reporting timeliness by 22%.",
+      "Optimized Oracle database performance using query tuning and connection pooling, reducing load times on high-volume reconciliation screens and improving usability for finance teams."
+    ],
+    image: "/projects/confirm.png",
   },
   {
     icon: FiShield,
-    title: "Cloud-Based API Gateway & Auth System",
-    description: "Developed centralized API gateway using Java and Spring Boot with Spring Security, JWT, and OAuth2.",
-    tags: ["Java", "Spring Boot", "Redis", "AWS", "OAuth2"],
-    highlights: ["Improved authentication control", "Reduced unauthorized access", "Low latency token management"],
-    image: "/projects/auth.png",
+    title: "Government of Gujarat IFMS 2.0 (Integrated Finance Management System)",
+    description: "Developed enterprise finance modules using Angular 12, Java, Spring Boot, and REST APIs to support budgeting, expenditure tracking, reconciliation, ePayment, and eRefund workflows across state departments.",
+    tags: ["Angular 12", "Java", "Spring Boot", "REST APIs", "OAuth2", "JWT", "RBAC"],
+    highlights: [
+      "Designed multi-step approval workflows with reactive forms and backend validations, ensuring consistent transaction handling across high-volume financial operations.",
+      "Secured application access using OAuth2, JWT, and RBAC while implementing validation across 20+ critical screens, reducing data entry errors by 25% and improving financial data accuracy."
+    ],
+    image: "/projects/ifms.png",
   },
 ];
 
@@ -44,7 +53,7 @@ const ProjectsSection = () => {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
           {projects.map((project, i) => (
             <motion.div
               key={project.title}

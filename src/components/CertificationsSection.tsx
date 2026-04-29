@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 import { FiAward, FiCloud, FiPieChart, FiCode, FiZap, FiServer, FiSettings } from "react-icons/fi";
 
 const certifications = [
-  { name: "AWS Certified Solutions Architect - Associate", provider: "AWS", icon: FiCloud },
-  { name: "Java Programming and Software Engineering Fundamentals", provider: "Coursera", icon: FiCode },
-  { name: "Spring Framework Specialization", provider: "Coursera", icon: FiZap },
-  { name: "Building Scalable Java Microservices with Spring Boot and Spring Cloud ", provider: "Coursera", icon: FiServer },
-  { name: "Full Stack Web Development with React", provider: "Coursera", icon: FiPieChart },
-  { name: "DevOps Foundations: CI/CD", provider: "LinkedIn Learning", icon: FiSettings },
+  { name: "IBM Full Stack Software Developer Professional Certificate", provider: "Coursera", icon: FiCode },
+  { name: "Meta Front-End Developer Professional Certificate", provider: "Coursera", icon: FiPieChart },
+  { name: "Google Cloud Digital Leader Certification", provider: "Coursera", icon: FiCloud },
+  { name: "Full-Stack Web Development with React Specialization", provider: "Coursera", icon: FiZap },
+  { name: "React.js Essential Training", provider: "LinkedIn Learning", icon: FiAward },
+  { name: "Node.js Essential Training", provider: "LinkedIn Learning", icon: FiServer },
 ];
 
 const CertificationsSection = () => {

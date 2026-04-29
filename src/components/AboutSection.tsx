@@ -4,17 +4,17 @@ import { useRef, useEffect, useState } from "react";
 import { FiZap, FiSettings, FiCode, FiCloud, FiShield } from "react-icons/fi";
 
 const highlights = [
-  { icon: FiCode, label: "Microservices" },
+  { icon: FiCode, label: "Full Stack (Java/Node)" },
   { icon: FiZap, label: "Event-Driven (Kafka)" },
-  { icon: FiCloud, label: "Cloud (AWS/GCP)" },
-  { icon: FiShield, label: "Spring Security" },
-  { icon: FiSettings, label: "CI/CD Pipelines" },
+  { icon: FiCloud, label: "Cloud (AWS/Azure/GCP)" },
+  { icon: FiShield, label: "OAuth2/JWT Security" },
+  { icon: FiSettings, label: "CI/CD (Jenkins/Docker)" },
 ];
 
 const counters = [
-  { target: 4, suffix: "+", label: "Years Experience" },
-  { target: 35, suffix: "%", label: "Throughput Increase" },
-  { target: 45, suffix: "%", label: "Faster Release Cycles" },
+  { target: 6, suffix: "+", label: "Years Experience" },
+  { target: 30, suffix: "%", label: "Faster Deployments" },
+  { target: 40, suffix: "%", label: "Reduced Duplication" },
 ];
 
 const Counter = ({ target, suffix, label }: { target: number; suffix: string; label: string }) => {
@@ -78,10 +78,7 @@ const AboutSection = () => {
           viewport={{ once: true }}
         >
           <p className="text-muted-foreground font-body text-xl md:text-2xl leading-relaxed">
-            Java Developer with 4+ years of experience delivering scalable, cloud-native applications using Java, Spring Boot, and React.js
-            across enterprise and fintech domains. Experienced in building microservices architectures, designing REST APIs, 
-            and implementing event-driven systems using Apache Kafka to support high-throughput and reliable data processing.
-            Skilled in securing applications using Spring Security, JWT, and OAuth2.
+            Full Stack Software Engineer with 6+ years of experience designing and building scalable applications using Java, Spring Boot, Angular, and Node.js across financial services, energy, and enterprise domains. Strong expertise in backend system design, REST API development, and microservices architecture, building distributed systems with Kafka-based event streaming and real-time data processing for high-volume workflows.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <div className="h-1 w-20 bg-accent rounded-full" />
