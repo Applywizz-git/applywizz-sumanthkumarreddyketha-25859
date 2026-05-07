@@ -22,7 +22,7 @@ const HeroSection = () => {
           >
             Senior Full Stack Software Engineer
           </motion.p>
-          <h1 className="text-4xl md:text-6xl lg:text-8xl font-heading font-black text-foreground leading-[1.1] mb-6 tracking-tighter italic">
+          <h1 className="text-3xl md:text-5xl lg:text-7xl font-heading font-black text-foreground leading-[1.1] mb-6 tracking-tight">
             Sumanth Kumar Reddy Ketha
           </h1>
           <p className="text-muted-foreground font-body text-lg lg:text-xl leading-relaxed max-w-xl mb-10 border-l-4 border-accent pl-6 mx-auto lg:mx-0">

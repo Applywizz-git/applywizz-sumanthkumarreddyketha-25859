@@ -23,7 +23,7 @@ const ContactSection = () => {
           className="text-center mb-16"
         >
           <p className="text-accent text-sm tracking-widest uppercase font-body mb-2">Get In Touch</p>
-          <h2 className="text-6xl md:text-8xl font-heading font-black text-foreground tracking-tighter">Contact</h2>
+          <h2 className="text-2xl md:text-4xl font-heading font-black text-foreground tracking-tighter">Contact</h2>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -38,7 +38,7 @@ const ContactSection = () => {
             style={{ perspective: 1200, transformStyle: "preserve-3d" }}
           >
             <div className="absolute top-0 left-0 w-full h-2 gradient-accent opacity-50" />
-            
+
             {(["name", "email"] as const).map((field) => (
               <div key={field} className="card-3d-content">
                 <label className="text-foreground font-heading font-black text-xs uppercase tracking-widest mb-2 block">{field}</label>
@@ -48,7 +48,7 @@ const ContactSection = () => {
                   placeholder={`Your ${field}...`}
                   value={form[field]}
                   onChange={(e) => setForm({ ...form, [field]: e.target.value })}
-                  className="w-full px-6 py-4 rounded-2xl bg-background/50 border-2 border-border text-foreground font-body text-base focus:outline-none focus:border-accent focus:ring-4 focus:ring-accent/10 transition-all backdrop-blur-sm"
+                  className="w-full px-6 py-4 rounded-2xl bg-background/50 border-2 border-border text-foreground font-body text-sm focus:outline-none focus:border-accent focus:ring-4 focus:ring-accent/10 transition-all backdrop-blur-sm"
                   whileFocus={{ translateZ: 20, scale: 1.02 }}
                 />
               </div>
@@ -61,7 +61,7 @@ const ContactSection = () => {
                 rows={4}
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
-                className="w-full px-6 py-4 rounded-2xl bg-background/50 border-2 border-border text-foreground font-body text-base focus:outline-none focus:border-accent focus:ring-4 focus:ring-accent/10 transition-all resize-none backdrop-blur-sm"
+                className="w-full px-6 py-4 rounded-2xl bg-background/50 border-2 border-border text-foreground font-body text-sm focus:outline-none focus:border-accent focus:ring-4 focus:ring-accent/10 transition-all resize-none backdrop-blur-sm"
                 whileFocus={{ translateZ: 20, scale: 1.02 }}
               />
             </div>
@@ -91,7 +91,7 @@ const ContactSection = () => {
             ].map((item, i) => (
               <motion.div
                 key={item.label}
-                className="flex items-center gap-4 md:gap-6 p-6 md:p-8 rounded-[2rem] bg-card border border-border cursor-pointer card-3d-hover group shadow-xl"
+                className="flex items-center gap-4 md:gap-6 p-4 md:p-6 rounded-[2rem] bg-card border border-border cursor-pointer card-3d-hover group shadow-xl"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -104,7 +104,7 @@ const ContactSection = () => {
                 </motion.div>
                 <div className="card-3d-content min-w-0">
                   <p className="text-accent font-heading font-black text-[10px] md:text-xs uppercase tracking-[0.3em] mb-1">{item.label}</p>
-                  <p className="text-lg md:text-xl lg:text-2xl font-heading font-black text-foreground group-hover:text-accent transition-colors break-all md:break-normal leading-tight">
+                  <p className="text-sm md:text-base lg:text-lg font-heading font-black text-foreground group-hover:text-accent transition-colors break-all md:break-normal leading-tight">
                     {item.value}
                   </p>
                 </div>
